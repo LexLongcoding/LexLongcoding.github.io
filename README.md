@@ -46,6 +46,10 @@ and its button appears; leave it `""` and it stays hidden.
 
 (Any other repo name works too; the address is then `https://lexlongcoding.github.io/<repo-name>/`.)
 
+## Hosted web versions
+- `virtualneon/`: the playable Virtual Neon synth (https://lexlongcoding.github.io/virtualneon/) and its manual. To update it, copy
+  `VirtualNeon.html` from the VirtualNeon repo to `virtualneon/index.html`.
+
 ## Notes
 - Instagram opens links in its own browser; everything here works there (no pop-ups, no downloads started by the page).
 - Fonts (Orbitron, Inter, Share Tech Mono) load from Google Fonts.
