@@ -176,12 +176,16 @@ const PROFILE = {
 };
 
 const PLUGINS = [
-  { name: "CHOPPAH", repo: "LexLongcoding/ChoppahVSTport", image: "choppah.jpg", isNew: true,
+  { name: "Black Light Chorus", repo: "LexLongcoding/BlackLightChorus", image: "black-light-chorus.jpg", isNew: true,
+    blurb: "A tape chorus built from a wobbly multi-head tape machine instead of an LFO: up to four playback heads ride one transport with real wow, flutter, drift and a bumpy tape splice, plus tape saturation, head wear and stereo instability. A black-light tube glows brighter the more effect you apply, and the glow-in-the-dark knobs light up with it.",
+    kind: "Effects", tags: ["Chorus", "Tape", "VST3", "Standalone", "Windows", "macOS", "Linux"],
+    download: true, manual: "docs/BlackLightChorus-User-Manual.pdf" },
+  { name: "CHOPPAH", repo: "LexLongcoding/ChoppahVSTport", image: "choppah.jpg",
     blurb: "The CHOPPAH breakbeat firmware for the M-VAVE FM-1, ported to a plugin on its own engine: 69 breaks cut into 16 slices on the keys, 11 performance pads (rolls, tape stop, glitch, dub), a live generator and a six-slot FX chain, synced to your DAW. Load your own loops, MIDI-learn any knob, or run it as a standalone app without a DAW.",
     kind: "Drums", tags: ["Breakbeat", "Sampler", "VST3", "Windows", "macOS", "Linux"],
     download: true, manual: "plugin/docs/CHOPPAH-VST3-Manual.pdf" },
   { name: "Rave Folder", repo: "LexLongcoding/RaveFolder", image: "rave-folder.jpg",
-    blurb: "A wavefolder with a live oscilloscope and fold-curve display, four fold modes, cascaded stages and a tempo-synced LFO you route with glowstick sliders, all under a rave light show.",
+    blurb: "A wavefolder with a live oscilloscope and fold-curve display, four fold modes, cascaded stages and a tempo-synced LFO you route with glowstick sliders, in a neon rave look.",
     kind: "Effects", tags: ["Wavefolder", "VST3", "Standalone", "Windows", "macOS", "Linux"],
     download: true, manual: "docs/RaveFolder-User-Manual.pdf" },
   { name: "Virtual Neon", repo: "LexLongcoding/VirtualNeon", image: "virtual-neon.jpg", isNew: true, web: "https://lexlongcoding.github.io/virtualneon/",
