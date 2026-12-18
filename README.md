@@ -49,10 +49,11 @@ and its button appears; leave it `""` and it stays hidden.
 ## Hosted web versions
 - `virtualneon/`: the playable Virtual Neon synth (https://lexlongcoding.github.io/virtualneon/) and its manual. To update it, copy
   `VirtualNeon.html` from the VirtualNeon repo to `virtualneon/index.html`.
-- `bassline-yf21/`, `blackbird/`, `dark-skies/`, `decu6000/`, `dzira/`, `voices/`: browser versions of those instruments. Each is one
+- `bassline-yf21/`, `blackbird/`, `dark-skies/`, `decu6000/`, `dzira/`, `voices/`, `woggledrum/`: browser versions of those instruments. Each is one
   self-contained `index.html` (the plugin's own C++ DSP compiled to WebAssembly, run in an AudioWorklet, plus a web UI); no build
   step here. To rebuild one after changing its plugin, use the `web-ports` sources (`build_all.sh`) and copy the new
-  `out/<name>/index.html` over the old one.
+  `out/<name>/index.html` over the old one. `woggledrum/` is built from the WoggleDrum repo itself: run `web/build.sh` there
+  and copy `web/out/index.html`.
 
 ## Notes
 - Instagram opens links in its own browser; everything here works there (no pop-ups, no downloads started by the page).
