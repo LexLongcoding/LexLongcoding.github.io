@@ -176,6 +176,10 @@ const PROFILE = {
 };
 
 const PLUGINS = [
+  { name: "Teal", repo: "LexLongcoding/TealAmp", image: "teal.jpg", isNew: true,
+    blurb: "A guitar amp and cab simulator that goes from clean to death metal. Six tube amp voices, 139 guitar and bass cabs you can blend two at a time, and a loader for your own impulse responses, with a live response curve. 77 presets run from jazz, country and surf to doom, djent and black metal. No built-in pedals or effects: put Big Puff or any other plugin in front of it, or play live with the standalone app.",
+    kind: "Effects", tags: ["Amp Sim", "Cab IR", "Guitar", "Bass", "VST3", "Standalone", "Windows", "macOS", "Linux"],
+    download: true, manual: "docs/Teal-User-Manual.pdf" },
   { name: "Big Puff - Fuzzstortion", repo: "LexLongcoding/BigPuff", image: "big-puff.jpg", isNew: true,
     blurb: "Ten classic fuzz pedals in one, behind the front of a bar-top fruit machine: Triangle, Ram's Head, the 1978 op-amp, Civil War, Green Russian, NYC reissue and more, each simulated from its schematic. The knobs are slot reels, every pedal gets a tone bypass switch, and SPIN rolls you a random sound. Plug in and play live with the standalone app.",
     kind: "Effects", tags: ["Fuzz", "Distortion", "Guitar", "VST3", "Standalone", "Windows", "macOS", "Linux"],
@@ -184,7 +188,7 @@ const PLUGINS = [
     blurb: "A 16-pad drum synth built on the original Mutable Instruments Braids, Plaits and Peaks code: 17 engines, any one on any pad, laid out like Groove Agent / General MIDI. A Woggle Bug and two LFOs (free, DAW or drum-clock sync) can modulate every engine control through its own CV input. Polymeter sequencer, 15 kits + INIT, 254 voice presets, MIDI learn and a sunrise look.",
     kind: "Drums", tags: ["Drum Synth", "Mutable Instruments", "Web", "Sequencer", "VST3", "Standalone", "Windows", "Linux"],
     download: true, manual: "docs/WoggleDrum-User-Manual.pdf" },
-  { name: "Clouds Tape Chorus", repo: "LexLongcoding/CloudTapeChorus", image: "cloud-tape-chorus.jpg", isNew: true,
+  { name: "Clouds Tape Chorus", repo: "LexLongcoding/CloudTapeChorus", image: "cloud-tape-chorus.jpg",
     blurb: "Alternative firmware for the Clouds Eurorack module: Spectral mode becomes a multi-head tape chorus, ported from Black Light Chorus. Up to four playback heads ride one wobbly transport, with reel wow, capstan flutter, tape saturation and a tape-loop splice you can fire from TRIG. Pitch sets the tape speed, with V/oct. Granular, Stretch and Looping Delay stay stock.",
     kind: "Eurorack", tags: ["Firmware", "Clouds", "Chorus", "Tape"],
     download: true, manual: "docs/Clouds-Tape-Chorus-Manual.pdf" },
