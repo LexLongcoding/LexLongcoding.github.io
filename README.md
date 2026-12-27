@@ -38,6 +38,11 @@ images/        one screenshot per plugin (JPG or PNG, about 960 px wide is plent
 Your profile links (GitHub, Instagram, YouTube, Bandcamp, email) are in `const PROFILE` just above. Fill in a link
 and its button appears; leave it `""` and it stays hidden.
 
+The search box looks through each card's name, kind, tags and blurb, and the **Play online** filter shows every card
+that has a `web` link, so new plugins work with both automatically. Keep blurbs to about 200 characters.
+
+`images/social-card.jpg` (1200x630) is the picture shown when the page is shared as a link.
+
 ## Put it online (free, GitHub Pages)
 1. Create a repository called **`LexLongcoding.github.io`** (public) and upload these files to it
    (`index.html`, `README.md` and the `images` folder).

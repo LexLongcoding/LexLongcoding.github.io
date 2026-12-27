@@ -7,7 +7,14 @@
 <meta name="description" content="Free and open-source audio plugins and Eurorack firmware by LexLongcoding: synths, drum machines, effects and mix tools.">
 <meta property="og:title" content="LexLongcoding // Plugins">
 <meta property="og:description" content="Free and open-source audio plugins: synths, drums, effects and mix tools.">
-<meta property="og:image" content="images/x-9.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lexlongcoding.github.io/">
+<meta property="og:image" content="https://lexlongcoding.github.io/images/social-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LexLongcoding: free and open-source audio plugins, over a neon city at night">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lexlongcoding.github.io/">
 <link rel="icon" type="image/png" href="images/logo-original.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,8 +51,10 @@ h1,h2,h3{font-family:Orbitron,Inter,sans-serif;line-height:1.05;text-wrap:balanc
   box-shadow:0 0 0 2px var(--pink),0 0 0 7px rgba(255,60,199,.18),0 0 48px rgba(255,60,199,.55),inset 0 0 30px rgba(61,232,255,.25)}
 .avatar img{width:72%;height:72%;object-fit:contain;filter:drop-shadow(0 0 6px rgba(255,60,199,.9)) drop-shadow(0 0 2px #fff)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.words{position:relative;isolation:isolate}
+.words::before{content:"";position:absolute;inset:-26px -60px;z-index:-1;background:radial-gradient(closest-side,rgba(7,6,26,.86) 45%,rgba(7,6,26,.6) 70%,transparent)}
 .tag{font-family:"Share Tech Mono",monospace;color:var(--cyan);font-size:17px;margin:0;text-shadow:0 0 12px rgba(61,232,255,.6)}
-.bio{color:#e2dcff;margin:14px auto 0;max-width:46ch;text-shadow:0 1px 8px #07061a}
+.bio{color:#f3efff;margin:14px auto 0;max-width:46ch;text-shadow:0 1px 8px #07061a}
 .socials{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
 .socials a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;
   background:rgba(12,8,36,.72);border:1px solid rgba(61,232,255,.45);backdrop-filter:blur(6px);transition:border-color .2s,box-shadow .2s}
@@ -59,7 +68,7 @@ h1,h2,h3{font-family:Orbitron,Inter,sans-serif;line-height:1.05;text-wrap:balanc
         <stop offset="0" stop-color="#04031a"/><stop offset=".45" stop-color="#140c45"/><stop offset=".78" stop-color="#3a1673"/><stop offset="1" stop-color="#07061a"/>
       </linearGradient>
       <radialGradient id="bloom" cx="600" cy="300" r="380" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".12" stop-color="#ffc2f1" stop-opacity=".85"/>
+        <stop offset="0" stop-color="#ffc2f1" stop-opacity=".8"/><stop offset=".12" stop-color="#ff8fdf" stop-opacity=".72"/>
         <stop offset=".34" stop-color="#ff3cc7" stop-opacity=".55"/><stop offset=".62" stop-color="#7b2cff" stop-opacity=".28"/><stop offset="1" stop-color="#3a1673" stop-opacity="0"/>
       </radialGradient>
       <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3de8ff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#ff3cc7"/></linearGradient>
@@ -100,8 +109,10 @@ h1,h2,h3{font-family:Orbitron,Inter,sans-serif;line-height:1.05;text-wrap:balanc
   <div class="profile">
     <div class="avatar"><img src="images/logo.png" alt="" width="128" height="128"></div>
     <h1 class="sr">LexLongcoding audio plugins</h1>
+    <div class="words">
     <p class="tag" id="tagline">Free and open-source audio plugins</p>
     <p class="bio" id="bio">Synths, drum machines, effects and mix tools for your DAW. VST3 and Standalone, built in the open on GitHub.</p>
+    </div>
     <nav class="socials" id="socials" aria-label="Profiles"></nav>
   </div>
 </header>
@@ -115,6 +126,13 @@ h1,h2,h3{font-family:Orbitron,Inter,sans-serif;line-height:1.05;text-wrap:balanc
 .filters{display:flex;flex-wrap:wrap;gap:8px}
 .filters button{font:600 14px Inter,sans-serif;color:var(--dim);background:transparent;border:1px solid var(--line);border-radius:999px;min-height:40px;padding:0 15px;cursor:pointer}
 .filters button[aria-pressed=true]{color:#07061a;background:var(--cyan);border-color:var(--cyan)}
+.filters .web{display:inline-flex;align-items:center;gap:7px;color:var(--ink);border-color:rgba(255,60,199,.6)}
+.filters .web svg{width:13px;height:13px;fill:var(--pink)}
+.filters .web[aria-pressed=true]{color:#07061a;background:var(--pink);border-color:var(--pink)}
+.filters .web[aria-pressed=true] svg{fill:currentColor}
+.search{flex:1 1 100%;font:16px Inter,sans-serif;color:var(--ink);background:#0e0a28;border:1px solid var(--line);border-radius:12px;min-height:46px;padding:0 16px;width:100%}
+.search::placeholder{color:var(--dim)}
+.search:focus{outline:2px solid var(--cyan);outline-offset:1px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{display:flex;flex-direction:column;background:linear-gradient(180deg,#191241,var(--card));border:1px solid var(--line);border-radius:16px;overflow:hidden;
@@ -138,13 +156,14 @@ h1,h2,h3{font-family:Orbitron,Inter,sans-serif;line-height:1.05;text-wrap:balanc
 .btns a.main{background:var(--pink);border-color:var(--pink);color:#fff;box-shadow:0 0 16px rgba(255,60,199,.35)}
 .btns a:not(.main):hover{border-color:var(--cyan)}
 .btns svg{width:17px;height:17px;fill:currentColor}
-.empty{color:var(--dim);text-align:center;padding:30px}
+.empty{grid-column:1/-1;color:var(--dim);text-align:center;padding:30px}
 @media(max-width:600px){.hero{min-height:600px}.btns{gap:6px}.btns a{padding:0 12px}.body{padding:14px 14px 16px}}
 </style>
 <main class="wall">
   <div class="wall-head">
-    <h2>Plugins &amp; firmware <small id="count"></small></h2>
+    <h2>Plugins &amp; firmware <small id="count" role="status"></small></h2>
     <div class="filters" id="filters" role="group" aria-label="Filter plugins"></div>
+    <input class="search" id="search" type="search" placeholder="Search by name, sound or platform" aria-label="Search plugins" autocomplete="off" spellcheck="false">
   </div>
   <div class="grid" id="grid"></div>
 </main>
@@ -177,47 +196,47 @@ const PROFILE = {
 
 const PLUGINS = [
   { name: "Distortion Master", repo: "LexLongcoding/DistortionMaster", image: "distortion-master.jpg",
-    blurb: "Six classic distortion pedals in one, each simulated from its schematic: Bat, Spirit Distortion, Blast Furnace, Super Distortion, Uno Distortion and Dungeon Master. Pick one from the drop-down and the panel shows that pedal's own controls, from three knobs to an octave fuzz with a boost and a four-way clipping switch. Zero reported latency, and made to sit in front of Teal or any other amp sim.",
+    blurb: "Six classic distortion pedals in one, each simulated from its schematic: Bat, Spirit Distortion, Blast Furnace, Super Distortion, Uno Distortion and Dungeon Master. The panel changes to match the pedal you pick.",
     kind: "Effects", tags: ["Distortion", "Fuzz", "Guitar", "VST3", "Windows", "macOS", "Linux"],
     download: true, manual: "docs/DistortionMaster-User-Manual.pdf" },
   { name: "Drive Tiger", repo: "LexLongcoding/DriveTiger", image: "drive-tiger.jpg",
-    blurb: "Six overdrive pedals in one, each simulated from its circuit: High Roller OD, OD - '79, Infinity Drive, Klone, Daisy Drive and Cyan Screamer. Pick one from the drop-down and the panel shows that pedal's own controls. Zero reported latency, and made to sit in front of Teal or any other amp sim.",
+    blurb: "Six overdrive pedals in one, each simulated from its circuit: High Roller OD, OD - '79, Infinity Drive, Klone, Daisy Drive and Cyan Screamer. The panel changes to match the pedal you pick.",
     kind: "Effects", tags: ["Overdrive", "Distortion", "Guitar", "VST3", "Windows", "macOS", "Linux"],
     download: true, manual: "docs/DriveTiger-User-Manual.pdf" },
   { name: "Teal", repo: "LexLongcoding/TealAmp", image: "teal.jpg",
-    blurb: "A guitar amp and cab simulator that goes from clean to death metal. Six tube amp voices, 139 guitar and bass cabs you can blend two at a time, and a loader for your own impulse responses, with a live response curve. 77 presets run from jazz, country and surf to doom, djent and black metal. No built-in pedals or effects: put Big Puff or any other plugin in front of it, or play live with the standalone app.",
+    blurb: "A guitar amp and cab simulator that goes from clean to death metal: six tube amp voices, 139 guitar and bass cabs you can blend two at a time, 77 presets and a loader for your own impulse responses.",
     kind: "Effects", tags: ["Amp Sim", "Cab IR", "Guitar", "Bass", "VST3", "Standalone", "Windows", "macOS", "Linux"],
     download: true, manual: "docs/Teal-User-Manual.pdf" },
   { name: "Big Puff - Fuzzstortion", repo: "LexLongcoding/BigPuff", image: "big-puff.jpg",
-    blurb: "Ten classic fuzz pedals in one, behind the front of a bar-top fruit machine: Triangle, Ram's Head, the 1978 op-amp, Civil War, Green Russian, NYC reissue and more, each simulated from its schematic. The knobs are slot reels, every pedal gets a tone bypass switch, and SPIN rolls you a random sound. Plug in and play live with the standalone app.",
+    blurb: "Ten classic fuzz pedals in one, from Triangle and Ram's Head to Green Russian, each simulated from its schematic. The knobs are slot-machine reels, and SPIN rolls you a random sound.",
     kind: "Effects", tags: ["Fuzz", "Distortion", "Guitar", "VST3", "Standalone", "Windows", "macOS", "Linux"],
     download: true, manual: "docs/BigPuff-User-Manual.pdf" },
   { name: "Woggle Drum", repo: "LexLongcoding/WoggleDrum", image: "woggle-drum.jpg", web: "https://lexlongcoding.github.io/woggledrum/",
-    blurb: "A 16-pad drum synth built on the original Mutable Instruments Braids, Plaits and Peaks code: 17 engines, any one on any pad, laid out like Groove Agent / General MIDI. A Woggle Bug and two LFOs (free, DAW or drum-clock sync) can modulate every engine control through its own CV input. Polymeter sequencer, 15 kits + INIT, 254 voice presets, MIDI learn and a sunrise look.",
+    blurb: "A 16-pad drum synth built on the original Mutable Instruments Braids, Plaits and Peaks code. 17 engines, any one on any pad, with a Woggle Bug modulator, polymeter sequencer and 254 voice presets.",
     kind: "Drums", tags: ["Drum Synth", "Mutable Instruments", "Web", "Sequencer", "VST3", "Standalone", "Windows", "Linux"],
     download: true, manual: "docs/WoggleDrum-User-Manual.pdf" },
   { name: "Clouds Tape Chorus", repo: "LexLongcoding/CloudTapeChorus", image: "cloud-tape-chorus.jpg",
-    blurb: "Alternative firmware for the Clouds Eurorack module: Spectral mode becomes a multi-head tape chorus, ported from Black Light Chorus. Up to four playback heads ride one wobbly transport, with reel wow, capstan flutter, tape saturation and a tape-loop splice you can fire from TRIG. Pitch sets the tape speed, with V/oct. Granular, Stretch and Looping Delay stay stock.",
+    blurb: "Alternative firmware for the Clouds Eurorack module: Spectral mode becomes a wobbly tape chorus with up to four playback heads, ported from Black Light Chorus. The other modes stay stock.",
     kind: "Eurorack", tags: ["Firmware", "Clouds", "Chorus", "Tape"],
     download: true, manual: "docs/Clouds-Tape-Chorus-Manual.pdf" },
   { name: "North Wind Phaser", repo: "LexLongcoding/NorthWindPhaser", image: "north-wind-phaser.jpg",
-    blurb: "A 4-24 stage phaser that goes from gentle and liquid to dense, metallic and resonant: Classic 4, 8, 12 and 16-24 stages, feedback, envelope-following and tempo-synced step modes, with one Intensity knob for subtle to intense. Its North Wind generator blows white, pink or brown noise with gusts, through the phaser or on top of it, while a little pine tree bends in the wind.",
+    blurb: "A 4-24 stage phaser that goes from gentle and liquid to dense and metallic, with envelope-following and tempo-synced modes. Its wind generator blows gusts of noise while a little pine tree bends.",
     kind: "Effects", tags: ["Phaser", "Noise", "VST3", "AU", "Standalone", "Windows", "macOS", "Linux"],
     download: true, manual: "docs/NorthWindPhaser-User-Manual.pdf" },
   { name: "Dark Skies", repo: "LexLongcoding/DarkSkies", image: "dark-skies.jpg", web: "https://lexlongcoding.github.io/dark-skies/",
-    blurb: "A digital drum synthesizer for modern dark techno: huge, controlled kicks with a WEIGHT macro, dense dual-resonator snares, six-operator FM hats, rides and crashes, and synthetic toms, plus percussion and FX - 16 voices on a General MIDI pad layout. A glowing 12AX7 tube on the drum bus, a step sequencer with a length per voice for polyrhythms, a stereo output per pad, 53 kits and 120 voice presets.",
+    blurb: "A drum synth for modern dark techno: huge, controlled kicks, dense snares and six-operator FM hats and cymbals through a glowing 12AX7 tube. 16 voices, a polyrhythmic step sequencer and 53 kits.",
     kind: "Drums", tags: ["Drum Synth", "Web", "Sequencer", "VST3", "Standalone", "Windows", "Linux"],
     download: true, manual: "docs/DarkSkies-User-Manual.pdf" },
   { name: "Trunk Rattler", repo: "LexLongcoding/TrunkRattler", image: "trunk-rattler.jpg",
-    blurb: "Any track, heard from outside a car with an outrageous subwoofer install: sub-bass pressure, an overdriven amp, blown-speaker breakup, and a car that rattles with the audio. Trunk panels boom, the trim chatters and the license plate buzzes on every bass hit, while the sedan on screen squats and shakes along. 10 presets plus your own, and a safety limiter so it never gets dangerously loud.",
+    blurb: "Any track, heard from outside a car with an outrageous subwoofer install: sub-bass pressure, an overdriven amp, blown speakers and rattling trunk panels, while the sedan on screen shakes along.",
     kind: "Effects", tags: ["Distortion", "Bass", "VST3", "AU", "Standalone", "Windows", "macOS", "Linux"],
     download: true, manual: "docs/TrunkRattler-User-Manual.pdf" },
   { name: "Black Light Chorus", repo: "LexLongcoding/BlackLightChorus", image: "black-light-chorus.jpg",
-    blurb: "A tape chorus built from a wobbly multi-head tape machine instead of an LFO: up to four playback heads ride one transport with real wow, flutter, drift and a bumpy tape splice, plus tape saturation, head wear and stereo instability. A black-light tube glows brighter the more effect you apply, and the glow-in-the-dark knobs light up with it.",
+    blurb: "A tape chorus built from a wobbly multi-head tape machine instead of an LFO, with real wow, flutter and saturation. A black-light tube glows brighter the more effect you apply.",
     kind: "Effects", tags: ["Chorus", "Tape", "VST3", "Standalone", "Windows", "macOS", "Linux"],
     download: true, manual: "docs/BlackLightChorus-User-Manual.pdf" },
   { name: "CHOPPAH", repo: "LexLongcoding/ChoppahVSTport", image: "choppah.jpg",
-    blurb: "The CHOPPAH breakbeat firmware for the M-VAVE FM-1, ported to a plugin on its own engine: 69 breaks cut into 16 slices on the keys, 11 performance pads (rolls, tape stop, glitch, dub), a live generator and a six-slot FX chain, synced to your DAW. Load your own loops, MIDI-learn any knob, or run it as a standalone app without a DAW.",
+    blurb: "The CHOPPAH breakbeat firmware for the M-VAVE FM-1, ported to a plugin: 69 breaks cut into 16 slices on the keys, 11 performance pads and a six-slot FX chain, synced to your DAW. Load your own loops too.",
     kind: "Drums", tags: ["Breakbeat", "Sampler", "VST3", "Windows", "macOS", "Linux"],
     download: true, manual: "plugin/docs/CHOPPAH-VST3-Manual.pdf" },
   { name: "Rave Folder", repo: "LexLongcoding/RaveFolder", image: "rave-folder.jpg",
@@ -250,10 +269,10 @@ const PLUGINS = [
     download: "https://github.com/LexLongcoding/parasites/releases", manual: "warps/TUNER.md" },
   { name: "VHS FX", repo: "LexLongcoding/VHS-FX", image: "vhs-fx.jpg",
     blurb: "The warmth and wear of VHS audio, with two tape engines and up to 10 generations of dubbing.",
-    kind: "Effects", tags: ["Tape", "VST3", "AU", "Standalone"], download: true, manual: "docs/VHS-FX-Owners-Manual.pdf" },
+    kind: "Effects", tags: ["Tape", "VST3", "AU", "Standalone", "Windows", "macOS", "Linux"], download: true, manual: "docs/VHS-FX-Owners-Manual.pdf" },
   { name: "Chord Zone", repo: "LexLongcoding/ChordZone", image: "chord-zone.jpg", web: "https://chord-zone.vercel.app/",
     blurb: "Scale-locked chords, strum, arpeggiator, pattern roll and a built-in piano. Play it in your browser or as a VST3.",
-    kind: "Synths", tags: ["Chords", "Web", "VST3", "Standalone"], download: true },
+    kind: "Synths", tags: ["Chords", "Web", "VST3", "Standalone", "Windows"], download: true },
   { name: "Bassline YF-21", repo: "LexLongcoding/BasslineYF21", image: "bassline-yf21.jpg", web: "https://lexlongcoding.github.io/bassline-yf21/",
     blurb: "Acid bass synthesizer with three oscillators, real slide and accent, and a 16-step sequencer.",
     kind: "Synths", tags: ["Acid", "Web", "VST3", "Standalone", "Windows", "Linux"],
@@ -264,26 +283,29 @@ const PLUGINS = [
     download: true, manual: "docs/Decu6000-User-Manual.pdf" },
   { name: "Mutaverbs", repo: "LexLongcoding/Mutaverbs", image: "mutaverbs.jpg",
     blurb: "The Beads, Clouds and Elements reverbs in one plugin, with an endless knob that morphs between them.",
-    kind: "Effects", tags: ["Reverb", "VST3", "AU", "Standalone"], download: true, manual: "MANUAL.md" },
+    kind: "Effects", tags: ["Reverb", "VST3", "AU", "Standalone", "Windows", "macOS"], download: true, manual: "MANUAL.md" },
   { name: "Dzira", repo: "LexLongcoding/Dzira", image: "dzira.jpg", web: "https://lexlongcoding.github.io/dzira/",
     blurb: "Six-voice drum synth with a step sequencer, kits, morph and FX, ported from the LXR-02 firmware.",
     kind: "Drums", tags: ["Drum synth", "Web", "VST3", "Standalone", "Windows", "Linux"],
     download: true, manual: "docs/manual/Dzira-Manual.pdf" },
   { name: "SynthGlue Synth Bus", repo: "LexLongcoding/SynthGlue", image: "synthglue.jpg",
     blurb: "Clean, glue and colour for synth buses: cleanup EQ with mono bass, bus compressor, tape and tube.",
-    kind: "Mixing", tags: ["Bus", "VST3", "Standalone"], download: true },
+    kind: "Mixing", tags: ["Bus", "VST3", "AU", "Standalone", "Windows", "macOS", "Linux"],
+    download: true, manual: "docs/SynthGlue-User-Manual.pdf" },
   { name: "Filter YF-19", repo: "LexLongcoding/FilterYF19", image: "filter-yf19.jpg",
     blurb: "A 12 dB OTA high-pass / low-pass filter whose resonance grows teeth, with MIDI control of every knob.",
     kind: "Effects", tags: ["Filter", "VST3", "Standalone", "Windows", "Linux"], download: true },
   { name: "Voices", repo: "LexLongcoding/Voices", image: "voices.jpg", web: "https://lexlongcoding.github.io/voices/",
     blurb: "Vocal synth, choir, vocoder, auto-tune and voice changer in one instrument.",
-    kind: "Synths", tags: ["Vocal", "Web", "VST3", "Standalone", "Windows", "Linux"], download: true },
+    kind: "Synths", tags: ["Vocal", "Web", "VST3", "Standalone", "Windows", "Linux"],
+    download: true, manual: "docs/Voices-User-Manual.pdf" },
   { name: "KitGlue Drum Bus", repo: "LexLongcoding/KitGlue", image: "kitglue.jpg",
     blurb: "Clean, glue and colour for the whole kit: cleanup EQ, bus compressor and saturation, 16 presets.",
-    kind: "Mixing", tags: ["Bus", "VST3", "AU", "Standalone"], download: true },
+    kind: "Mixing", tags: ["Bus", "VST3", "AU", "Standalone", "Windows", "macOS", "Linux"],
+    download: true, manual: "docs/KitGlue-User-Manual.pdf" },
   { name: "LXR Voices", repo: "LexLongcoding/LXR-Plugins", image: "lxr.jpg",
     blurb: "Six CLAP and VST3 drum voices and effects built on the Sonic Potions LXR drum engine.",
-    kind: "Drums", tags: ["Drum voices", "CLAP", "VST3"], download: true },
+    kind: "Drums", tags: ["Drum voices", "CLAP", "VST3", "Windows"], download: true },
 ];
 /* ===================================================================== */
 
@@ -331,14 +353,25 @@ function card(p) {
 }
 const grid = document.getElementById("grid"), count = document.getElementById("count"), filters = document.getElementById("filters");
 const kinds = ["All", ...new Set(PLUGINS.map(p => p.kind))];
-let current = "All";
+const search = document.getElementById("search");
+let current = "All", webOnly = false;
+filters.innerHTML = kinds.map(k => `<button type="button" data-k="${esc(k)}">${esc(k)}</button>`).join("")
+  + `<button type="button" class="web" data-web>${ICON.play}Play online</button>`;
+const haystack = p => [p.name, p.kind, ...(p.tags || []), p.web ? "play online browser" : "", p.blurb].join(" ").toLowerCase();
 function render() {
-  const list = PLUGINS.filter(p => current === "All" || p.kind === current);
-  grid.innerHTML = list.length ? list.map(card).join("") : '<p class="empty">Nothing here yet.</p>';
+  const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = PLUGINS.filter(p => (current === "All" || p.kind === current) && (!webOnly || p.web)
+    && words.every(w => haystack(p).includes(w)));
+  grid.innerHTML = list.length ? list.map(card).join("") : '<p class="empty">No plugins match. Try another word or filter.</p>';
   count.textContent = `${list.length} of ${PLUGINS.length}`;
-  filters.innerHTML = kinds.map(k => `<button type="button" aria-pressed="${k === current}" data-k="${esc(k)}">${esc(k)}</button>`).join("");
+  for (const b of filters.children) b.setAttribute("aria-pressed", "web" in b.dataset ? webOnly : b.dataset.k === current);
 }
-filters.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; current = b.dataset.k; render(); });
+filters.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if ("web" in b.dataset) webOnly = !webOnly; else current = b.dataset.k;
+  render();
+});
+search.addEventListener("input", render);
 render();
 document.getElementById("year").textContent = new Date().getFullYear();
 
