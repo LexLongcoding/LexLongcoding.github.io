@@ -40,7 +40,7 @@ class MidnightZero extends AudioWorkletProcessor {
     if ((this.frames += n) >= sampleRate / 40) {
       this.frames = 0; const at = x.scopeAt(), s = new Float32Array(512);
       s.set(this.S.subarray(at)); s.set(this.S.subarray(0, at), 512 - at);
-      this.port.postMessage([s, x.takePeak(), x.voices(), x.arpLed(), x.seqNow(), x.seqSongPos(), x.takeHits(), Array.from({ length: 16 }, (_, t) => x.seqStep(t))], [s.buffer]);
+      this.port.postMessage([s, x.takePeak(), x.voices(), x.arpLed(), x.seqNow(), x.seqSongPos(), x.takeHits(), Array.from({ length: 16 }, (_, t) => x.seqStep(t)), Array.from({ length: 8 }, (_, o) => x.opLevel(o))], [s.buffer]);
     }
     return true;
   }

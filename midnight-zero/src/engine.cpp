@@ -100,6 +100,7 @@ API (sustain) void sustain (int s) { synth.setSustain (s != 0); }
 API (allOff) void allOff() { synth.allNotesOff(); }
 API (panic) void panic() { synth.reset(); drums.reset(); fxSynth.clear(); fxDrums.clear(); playing = false; seq.rollHeld = 0; }
 API (voices) int voices() { return synth.activeVoices(); }
+API (opLevel) float opLevel (int o) { return synth.opLevel (o & 7); }
 API (arpLed) int arpLed() { return synth.led().load(); }
 API (scopePtr) float* scopePtr() { return scope; }
 API (scopeAt) int scopeAt() { return scopePos; }

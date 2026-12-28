@@ -47,6 +47,10 @@ int main()
     }
     printf ("],\n\"synthEnd\":%d,\"kitStart\":%d,\"kitEnd\":%d,\"drums\":%d,\"fields\":%d,\"voiceFields\":%d,\n\"pads\":[", kSynthFx + F_COUNT, kDrumFx, kDrumLevel + 1, kDrums, (int) D_COUNT, (int) D_LEVEL);
     for (int p = 0; p < kPads; ++p) printf ("%s%s", p ? "," : "", q (padName (p)).c_str());
+    printf ("],\n\"algos\":["); first = true;   // carriers, feedback from / to, then the modulators of each operator
+    for (auto& r : algorithms()) { printf ("%s[%d,%d,%d", first ? "" : ",", r.carriers, r.fbSrc, r.fbDst); first = false; for (int m : r.mods) printf (",%d", m); printf ("]"); }
+    printf ("],\n\"waves\":[");
+    for (int w = 0; w < 8; ++w) { printf ("%s[", w ? "," : ""); for (int i = 0; i <= 64; ++i) printf ("%s%.2f", i ? "," : "", waves().t[w][i * WaveTables::size / 64]); printf ("]"); }
     printf ("],\n\"notes\":["); NoteMap m;
     for (int n = 0; n < 128; ++n) { float s = 0; DrumEngine::gmOffset (n, s); printf ("%s[%d,%g]", n ? "," : "", m.padForNote (n), s); }
     printf ("]"); list ("patches", synthRaw, false); list ("kits", kitRaw, false); list ("voices", voiceRaw, true); printf ("}\n");
