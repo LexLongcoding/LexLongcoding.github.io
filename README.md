@@ -61,8 +61,9 @@ that has a `web` link, so new plugins work with both automatically. Keep blurbs 
   and copy `web/out/index.html`.
 - `midnight-zero/`: Midnight Zero, built the same way. Its sources are here in `midnight-zero/src/`. To rebuild it after changing the plugin, run
   `midnight-zero/src/build.sh /path/to/MidnightZero` (the script lists what it needs). The drum sequencer is the plugin's own
-  `Source/seq/Sequencer.h`, and its pattern sets use the same `.mzpattern` files. Not in the web version yet: LFO, modulation and
-  pitch-envelope pages, MIDI file playback and saving sounds.
+  `Source/seq/Sequencer.h`, and its pattern sets use the same `.mzpattern` files. Saved sounds and patterns live in the
+  visitor's browser (localStorage) and download as the plugin's own `.mzpatch`, `.mzkit` and `.mzpattern` files. Not in the web version:
+  MIDI file playback and saving single drum voices.
 
 ## Notes
 - Instagram opens links in its own browser; everything here works there (no pop-ups, no downloads started by the page).
