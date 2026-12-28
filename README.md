@@ -59,6 +59,9 @@ that has a `web` link, so new plugins work with both automatically. Keep blurbs 
   step here. To rebuild one after changing its plugin, use the `web-ports` sources (`build_all.sh`) and copy the new
   `out/<name>/index.html` over the old one. `woggledrum/` is built from the WoggleDrum repo itself: run `web/build.sh` there
   and copy `web/out/index.html`.
+- `midnight-zero/`: Midnight Zero, built the same way. Its sources are here in `midnight-zero/src/`. To rebuild it after changing the plugin, run
+  `midnight-zero/src/build.sh /path/to/MidnightZero` (the script lists what it needs). Not in the web version yet: operator editing, LFO and
+  pitch-envelope pages, the drum step sequencer, MIDI file playback and saving.
 
 ## Notes
 - Instagram opens links in its own browser; everything here works there (no pop-ups, no downloads started by the page).
